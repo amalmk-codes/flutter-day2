@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Flutter Chat UI Workshop Project
 
 A lightweight Flutter chat application built for UI/UX learning, navigation practice, and component-based architecture demonstrations.
@@ -149,3 +150,6 @@ This project is available for educational and personal use.
 ---
 
 Built with Flutter as a practical foundation for learning application architecture, navigation patternss, and modern mobile UI development.
+=======
+# flutter-day2
+>>>>>>> 63dba85bfd946dca5d6eed235dc44fcc1424f1bc
